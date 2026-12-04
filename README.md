@@ -29,3 +29,8 @@ A lightweight and framework-agnostic state management library inspired by Pinia.
 
 ## Open Git Calendar
 [![Contribution calendar](https://opengitcalendar-web.fly.dev/u/emre-can-eskimez/calendar.svg)](https://opengitcalendar-web.fly.dev/u/emre-can-eskimez)
+
+[![Contribution stats](https://opengitcalendar-web.fly.dev/u/emre-can-eskimez/stats.svg)](https://opengitcalendar-web.fly.dev/u/emre-can-eskimez)
+
+
+[![Contributions per source](https://opengitcalendar-web.fly.dev/u/emre-can-eskimez/split.svg)](https://opengitcalendar-web.fly.dev/u/emre-can-eskimez)
