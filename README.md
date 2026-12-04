@@ -25,3 +25,7 @@ A lightweight and framework-agnostic state management library inspired by Pinia.
 
 [![Github stats](https://github-readme-stats.vercel.app/api?username=dot357&show_icons=true&include_all_commits=true)](https://github.com/dot357/github-readme-stats)
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=dot357&layout=compact)](https://github.com/dot357/github-readme-stats)
+
+
+## Open Git Calendar
+[![Contribution calendar](https://opengitcalendar-web.fly.dev/u/emre-can-eskimez/calendar.svg)](https://opengitcalendar-web.fly.dev/u/emre-can-eskimez)
