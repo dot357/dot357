@@ -1,38 +1,94 @@
-# Hey 👋, I'm Emre Can Eskimez
 
-Senior Frontend Developer based in The Netherlands, specializing in JavaScript/TypeScript development with a focus on Vue.js and React.
+# Hey, I'm Emre Can Eskimez 👋
 
-## 🛠 Technical Expertise
+**Software Engineer · Product Builder · Open Source Enthusiast**
 
-- Frontend: Vue.js, React, Astro JS, JSDOC, Ionic, React Native, TypeScript, Advanced CSS/SCSS, Tailwind
-- State Management & Testing: Vuex/Pinia, Redux, MobX, Cypress, Vitest, Jest
-- Performance & Architecture: SSR, SPA, Static Site Generation (JAM stack)
-- Tools & Platforms: Vite, Webpack, Docker, CI/CD
+📍 Based in the Netherlands
 
-## 🔍 Featured Project
+I build software, developer tools, and infrastructure that make complex
+problems simpler. My interests span frontend architecture, platform
+engineering, developer experience, and AI-powered automation.
 
-### [Simpstore](https://github.com/dot357/simpstore)
-A lightweight and framework-agnostic state management library inspired by Pinia. This TypeScript-based library provides an elegant solution for managing application state in small to medium-scale projects.
+I enjoy building things from scratch, challenging existing solutions,
+and turning ideas into real products.
 
-## 🤝 Let's Connect
+[GitHub](https://github.com/dot357) · [GitLab](https://gitlab.com/dot357) · [LinkedIn](https://www.linkedin.com/in/emrecaneskimez/) · [Email](mailto:emrecaneskimez@outlook.com)
 
-[![Gmail Badge](https://img.shields.io/badge/-emrecaneskimez@outlook.com-c14438?style=flat&logo=Gmail&logoColor=white&link=mailto:emrecaneskimez@outlook.com)](mailto:emrecaneskimez@outlook.com) 
-[![Linkedin Badge](https://img.shields.io/badge/-emrecaneskimez-0072b1?style=flat&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/emrecaneskimez/)](https://www.linkedin.com/in/emrecaneskimez/) 
-[![Github Badge](https://img.shields.io/badge/-dot357-grey?style=flat&logo=github&logoColor=white&link=https://github.com/dot357/)](https://www.github.com/dot357/)
-[![NPM Badge](https://img.shields.io/badge/-dot357-red?style=flat&logo=npm&logoColor=white&link=https://www.npmjs.com/~dot357)](https://www.npmjs.com/~dot357)
+---
 
-## 📊 GitHub Stats
+## Engineering Activity
 
-[![Github stats](https://github-readme-stats.vercel.app/api?username=dot357&show_icons=true&include_all_commits=true)](https://github.com/dot357/github-readme-stats)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=dot357&layout=compact)](https://github.com/dot357/github-readme-stats)
+My development activity across multiple Git platforms, powered by
+**Open Git Calendar**.
 
+[![Contribution calendar](https://staging.opengitcalendar.com/u/emre-can-eskimez/calendar.svg)](https://staging.opengitcalendar.com/u/emre-can-eskimez)
 
-## Open Git Calendar
-[![Contribution calendar](https://opengitcalendar-web.fly.dev/u/emre-can-eskimez/calendar.svg)](https://opengitcalendar-web.fly.dev/u/emre-can-eskimez)
+[![Contribution stats](https://staging.opengitcalendar.com/u/emre-can-eskimez/stats.svg)](https://staging.opengitcalendar.com/u/emre-can-eskimez)
 
-[![Contribution stats](https://opengitcalendar-web.fly.dev/u/emre-can-eskimez/stats.svg)](https://opengitcalendar-web.fly.dev/u/emre-can-eskimez)
+[![Contributions per source](https://staging.opengitcalendar.com/u/emre-can-eskimez/split.svg)](https://staging.opengitcalendar.com/u/emre-can-eskimez)
 
+> My work isn't limited to a single Git platform. Neither should my contribution history be.
 
-[![Contributions per source](https://opengitcalendar-web.fly.dev/u/emre-can-eskimez/split.svg)](https://opengitcalendar-web.fly.dev/u/emre-can-eskimez)
+[Explore my complete developer activity →](https://staging.opengitcalendar.com/u/emre-can-eskimez)
 
+---
 
+## What I Work With
+
+| Area | Technologies |
+| :--- | :--- |
+| Frontend | TypeScript, Vue, React, Nuxt, Astro |
+| Backend | Node.js, NestJS, PostgreSQL, Supabase |
+| Architecture | Design Systems, SDKs, Microservices |
+| Infrastructure | Docker, CI/CD, Vite |
+| AI & Automation | LLMs, MCP, Agentic Systems, n8n |
+| Quality | Cypress, Vitest, Storybook |
+| Observability | Sentry, PostHog |
+
+---
+
+## What I'm Building
+
+### Open Git Calendar
+
+A unified developer identity that brings contributions from different
+Git platforms together.
+
+Making engineering work more visible, portable, and meaningful,
+regardless of where the code lives.
+
+[Explore my profile →](https://staging.opengitcalendar.com/u/emre-can-eskimez)
+
+### Orchestrator
+
+An AI-powered orchestration platform for managing agents, workflows,
+and engineering tasks across multiple repositories.
+
+### Simpstore
+
+A lightweight, framework-agnostic state management library written
+in TypeScript.
+
+---
+
+## Engineering Interests
+
+- Developer experience and productivity
+- AI agents and multi-repository orchestration
+- Generative UI and Model Context Protocol
+- Frontend architecture and design systems
+- Open-source software and developer identity
+- Infrastructure and workflow automation
+
+---
+
+## Beyond the Keyboard
+
+When I'm not building software, you'll probably find me boxing,
+doing calisthenics, paragliding, ice skating, or producing music.
+
+Always learning. Always building.
+
+---
+
+**Build things. Solve problems. Keep exploring.**
