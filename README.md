@@ -21,15 +21,15 @@ and turning ideas into real products.
 My development activity across multiple Git platforms, powered by
 **Open Git Calendar**.
 
-[![Contribution calendar](https://staging.opengitcalendar.com/u/emre-can-eskimez/calendar.svg)](https://staging.opengitcalendar.com/u/emre-can-eskimez)
+[![Contribution calendar](https://opengitcalendar.com/u/emre-can-eskimez/calendar.svg)](https://opengitcalendar.com/u/emre-can-eskimez)
 
-[![Contribution stats](https://staging.opengitcalendar.com/u/emre-can-eskimez/stats.svg)](https://staging.opengitcalendar.com/u/emre-can-eskimez)
+[![Contribution stats](https://opengitcalendar.com/u/emre-can-eskimez/stats.svg)](https://opengitcalendar.com/u/emre-can-eskimez)
 
-[![Contributions per source](https://staging.opengitcalendar.com/u/emre-can-eskimez/split.svg)](https://staging.opengitcalendar.com/u/emre-can-eskimez)
+[![Contributions per source](https://opengitcalendar.com/u/emre-can-eskimez/split.svg)](https://opengitcalendar.com/u/emre-can-eskimez)
 
 > My work isn't limited to a single Git platform. Neither should my contribution history be.
 
-[Explore my complete developer activity →](https://staging.opengitcalendar.com/u/emre-can-eskimez)
+[Explore my complete developer activity →](https://opengitcalendar.com/u/emre-can-eskimez)
 
 ---
 
